@@ -26,29 +26,32 @@ LANGUAGE ~English~
 LANGUAGE ~Schinese~
 	 ~schinese~
 	 ~KimPirate/Schinese/Setup.tra~
+
 	 
 BEGIN @0
 
+LOAD_TRA ~KimPirate/%LANGUAGE%/TP2.tra~
+
 COPY ~KimPirate/Cre/Kim.cre~ ~override~
-  SAY NAME1 ~Kim~
-  SAY NAME2 ~Kim~
-  SAY LEADER ~Call me Captain~
-  SAY TIRED ~I need my hammock!~
-  SAY BORED ~I chew my nails already.~
-  SAY BATTLE_CRY1 ~For the captain!~
-  SAY BATTLE_CRY2 ~Taste your own blood!~
-  SAY DAMAGE ~Ah.~
+  SAY NAME1 @1000
+  SAY NAME2 @1001
+  SAY LEADER @1002
+  SAY TIRED @1003
+  SAY BORED @1004
+  SAY BATTLE_CRY1 @1005
+  SAY BATTLE_CRY2 @1006
+  SAY DAMAGE @1007
   SAY BIO @47
-  SAY DYING ~Damned fools.~
-  SAY HURT ~A potion would help.~
-  SAY SELECT_COMMON1 ~Make it quick~
-  SAY SELECT_COMMON2 ~What?~
-  SAY SELECT_ACTION1 ~Already done.~
-  SAY SELECT_ACTION2 ~Yessir~
-  SAY CRITICAL_HIT  ~There you go~
-  SAY CRITICAL_MISS ~Damned magic~
-  SAY TARGET_IMMUNE  ~Damned magic~
-  SAY INVENTORY_FULL ~I'm not your pack mule!~
+  SAY DYING @1008
+  SAY HURT @1009
+  SAY SELECT_COMMON1 @1010
+  SAY SELECT_COMMON2 @1011
+  SAY SELECT_ACTION1 @1012
+  SAY SELECT_ACTION2 @1013
+  SAY CRITICAL_HIT  @1014
+  SAY CRITICAL_MISS @1015
+  SAY TARGET_IMMUNE  @1016
+  SAY INVENTORY_FULL @1017
 
 
 COPY ~KimPirate/Cre/VampKim.cre~ ~override~
